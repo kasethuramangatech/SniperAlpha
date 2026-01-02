@@ -1,0 +1,11 @@
+# Ignore Data & Artifacts
+# PyCharm & System
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Heavy Artifacts to Ignore
+data_cache/
+models/
+reports/
